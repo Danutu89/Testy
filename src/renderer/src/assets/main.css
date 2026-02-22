@@ -1,0 +1,5 @@
+/* Global styles are managed in App.svelte */
+#app {
+  width: 100%;
+  height: 100vh;
+}
